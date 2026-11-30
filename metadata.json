@@ -1,0 +1,6 @@
+{
+  "name": "THE98 CHAT",
+  "description": "Native Android real-time messaging, media sharing, voice notes, status updates, communities, and calling app powered by Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
